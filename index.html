@@ -4,21 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Graduation Dinner · Magical Winter</title>
-<meta name="description" content="9th Grade invites you to their Graduation Dinner · A Magical Winter Christmas · Sunday, December 20, 2026, 5:30 PM · InterContinental Miramar Hotel.">
+<meta name="description" content="9th Grade invites you to their Graduation Dinner · A Magical Winter Christmas · Sunday, December 20, 2026, 6:00 PM – 12:00 AM · InterContinental Miramar Hotel.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Digital Invitation">
 <meta property="og:url" content="https://jadeinkinvitacionesdigitales-source.github.io/cena-graduacion-9no-grado/">
 <meta property="og:title" content="Graduation Dinner · 9th Grade ❄️ Magical Winter">
-<meta property="og:description" content="You are our special guest · Sunday, December 20, 5:30 PM · InterContinental Miramar Hotel">
-<meta property="og:image" content="https://jadeinkinvitacionesdigitales-source.github.io/cena-graduacion-9no-grado/assets/og-preview-en.jpg">
-<meta property="og:image:secure_url" content="https://jadeinkinvitacionesdigitales-source.github.io/cena-graduacion-9no-grado/assets/og-preview-en.jpg">
+<meta property="og:description" content="You are our special guest · Sunday, December 20, 6:00 PM – 12:00 AM · InterContinental Miramar Hotel">
+<meta property="og:image" content="https://jadeinkinvitacionesdigitales-source.github.io/cena-graduacion-9no-grado/assets/og-preview-v3.jpg">
+<meta property="og:image:secure_url" content="https://jadeinkinvitacionesdigitales-source.github.io/cena-graduacion-9no-grado/assets/og-preview-v3.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="9th Grade Graduation Dinner · Magical Winter">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://jadeinkinvitacionesdigitales-source.github.io/cena-graduacion-9no-grado/assets/og-preview-en.jpg">
+<meta name="twitter:image" content="https://jadeinkinvitacionesdigitales-source.github.io/cena-graduacion-9no-grado/assets/og-preview-v3.jpg">
 <link rel="icon" href="assets/pearl-flake.webp">
 <meta name="theme-color" content="#0a1a3a">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -296,7 +296,7 @@ body.editing #lang{display:none}
     <div class="info">
       <div class="item reveal">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-        <div><p class="lbl">Time</p><p class="val">5:30 P.M.</p></div>
+        <div><p class="lbl">Time</p><p class="val">6:00 P.M. – 12:00 A.M.</p></div>
       </div>
       <div class="item reveal">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
@@ -464,8 +464,8 @@ const CONFIG = {
   // Número de WhatsApp para confirmar (con código de país, sin + ni espacios). Ej: '50761234567'.
   // Si se deja vacío, WhatsApp abre para elegir el contacto.
   whatsapp: '50762065753',
-  eventStart: '2026-12-20T17:30:00-05:00',
-  eventEnd:   '2026-12-20T22:00:00-05:00',
+  eventStart: '2026-12-20T18:00:00-05:00',
+  eventEnd:   '2026-12-21T00:00:00-05:00',
 };
 /* ========================================== */
 
@@ -580,10 +580,10 @@ document.getElementById('rsvpForm').addEventListener('submit', e => {
   const yes = document.querySelector('input[name=att]:checked').value === 'si';
   const n = document.getElementById('fCount').value;
   const msg = LANG === 'es' ? (yes
-    ? `❄️ ¡Hola! Soy ${name} y confirmo mi asistencia a la Cena de Graduación de 9° Grado · Invierno Mágico (domingo 20 de diciembre, 5:30 p.m.). Asistiremos: ${n} persona(s). ✨`
+    ? `❄️ ¡Hola! Soy ${name} y confirmo mi asistencia a la Cena de Graduación de 9° Grado · Invierno Mágico (domingo 20 de diciembre, de 6:00 p.m. a 12:00 a.m.). Asistiremos: ${n} persona(s). ✨`
     : `❄️ ¡Hola! Soy ${name}. Muchas gracias por la invitación a la Cena de Graduación de 9° Grado; lamentablemente no podré asistir. ¡Felicidades y felices fiestas! ✨`)
   : yes
-    ? `❄️ Hi! This is ${name} and I confirm my attendance at the 9th Grade Graduation Dinner · Magical Winter (Sunday, December 20, 5:30 PM). Number of guests: ${n}. ✨`
+    ? `❄️ Hi! This is ${name} and I confirm my attendance at the 9th Grade Graduation Dinner · Magical Winter (Sunday, December 20, 6:00 PM – 12:00 AM). Number of guests: ${n}. ✨`
     : `❄️ Hi! This is ${name}. Thank you so much for the invitation to the 9th Grade Graduation Dinner; unfortunately I won’t be able to attend. Congratulations and happy holidays! ✨`;
   const num = CONFIG.whatsapp.replace(/\D/g, '');
   window.open(`https://wa.me/${num}?text=${encodeURIComponent(msg)}`, '_blank');
